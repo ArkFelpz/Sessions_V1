@@ -1,0 +1,7 @@
+name: Sessions
+version: 1.2
+api:
+- 4.0.0
+- 3.0.0
+main: Sessions\Sessions
+authors: ["ArkFelpz"]
